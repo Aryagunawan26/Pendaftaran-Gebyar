@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f542f" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>Gebyar Al Azhar Hamka 2027 | YSCC Cirebon</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          colors: {
+            azhar: {
+              50: '#eefaf2',
+              100: '#d5f2df',
+              200: '#b0e5c3',
+              500: '#1b8a4b',
+              600: '#146c3c',
+              700: '#0f542f',
+              800: '#0c4326',
+              900: '#08301b',
+            },
+            sd: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              600: '#1d4ed8',
+              700: '#1e40af',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-[#f4f7f5] text-slate-800 antialiased selection:bg-azhar-100 selection:text-azhar-800">
+
+  <!-- Sticky Navbar Bersih -->
+  <header class="safe-sticky bg-white/90 backdrop-blur-lg border-b border-slate-200/70">
+    <div class="max-w-3xl mx-auto px-4 h-15 py-2.5 flex items-center justify-between gap-2">
+      <a href="#" class="flex items-center gap-2.5 min-w-0">
+        <img src="assets/logo.png" alt="Logo Al Azhar" class="w-8 h-8 object-contain shrink-0 rounded-md" />
+        <div class="leading-tight min-w-0">
+          <p class="text-[13px] font-extrabold text-azhar-800 tracking-tight truncate">Gebyar Al Azhar</p>
+          <p class="text-[9.5px] sm:text-[10.5px] font-medium text-slate-500 truncate">Yayasan Siti Chodidjah Cirebon</p>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <button id="btn-share" type="button" aria-label="Salin link pendaftaran"
+                class="tap-scale inline-flex items-center justify-center w-8 h-8 sm:w-8.5 sm:h-8.5 p-1.5 sm:p-2 rounded-full border border-slate-200 bg-white hover:bg-slate-50 text-slate-600 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+          </svg>
+        </button>
+
+        <a href="#pilih-unit"
+           class="tap-scale inline-flex items-center justify-center px-3.5 sm:px-4 py-1.5 rounded-full bg-azhar-700 hover:bg-azhar-800 text-white text-xs font-bold shadow-sm transition">
+          Daftar
+        </a>
+      </div>
+    </div>
+  </header>
+  
+  <main class="max-w-3xl mx-auto px-4 pb-16">
+
+    <!-- Hero Hijau Berkarakter dengan Ornamen Islami -->
+    <section class="mt-4 relative overflow-hidden rounded-3xl bg-gradient-to-br from-azhar-900 via-azhar-700 to-azhar-500 text-white px-5 py-7 sm:p-10 shadow-lg shadow-azhar-900/10 reveal">
+      <div class="hero-pattern pointer-events-none absolute inset-0 opacity-20"></div>
+      <!-- ORNAMEN 1: Siluet Bintang 8 Sudut Islami di Sudut Kanan Bawah -->
+      <svg class="pointer-events-none absolute -bottom-10 -right-10 w-44 h-44 text-amber-300/15" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M50 5l11.5 18L82 22l-1 20.5L95 50 81 62.5 82 83 61.5 82 50 95 38.5 82 18 83l1-20.5L5 50l14-7.5L18 22l20.5 1L50 5z" />
+        <circle cx="50" cy="50" r="18" />
+        <rect x="36" y="36" width="28" height="28" transform="rotate(45 50 50)" />
+      </svg>
+      <div class="pointer-events-none absolute -top-20 -right-20 w-64 h-64 rounded-full bg-emerald-300/15 blur-2xl"></div>
+      <div class="pointer-events-none absolute -bottom-24 -left-16 w-60 h-60 rounded-full bg-amber-300/15 blur-2xl"></div>
+
+      <div class="relative z-10 text-center sm:text-left">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 backdrop-blur-sm text-[11px] font-semibold text-emerald-50">
+          <span class="relative flex h-2 w-2 shrink-0">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-300 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-amber-300"></span>
+          </span>
+          TK, SD &amp; SMP Islam Al Azhar Cirebon
+        </div>
+
+        <h1 class="mt-4 text-[30px] sm:text-[42px] font-extrabold tracking-tight leading-[1.12]">
+          Gebyar Al Azhar<br />
+          <span class="text-amber-300">Hamka 2027</span>
+        </h1>
+
+        <p class="mt-3 text-[13.5px] sm:text-[15px] text-emerald-50/90 leading-relaxed max-w-lg mx-auto sm:mx-0">
+          Bersama Al Azhar, raih prestasi dan bangun masa depan. Bertempat di Jl. Kampung Melati No. 7 Kesambi, Kota Cirebon.
+        </p>
+
+        <div class="mt-6 flex flex-col sm:flex-row gap-2.5 justify-center sm:justify-start">
+          <a id="btn-hero-daftar" href="#" target="_blank" rel="noopener noreferrer"
+             class="tap-scale inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-sm shadow-sm transition">
+            <span>Isi Formulir Pendaftaran</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </a>
+          <a id="btn-juknis" href="#" target="_blank" rel="noopener noreferrer"
+             class="tap-scale inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold text-sm backdrop-blur-sm transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            <span>Unduh Juknis (PDF)</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Poster Acara -->
+    <section class="mt-4 reveal">
+      <div class="rounded-2xl overflow-hidden bg-white shadow-sm border border-slate-200/70">
+        <img src="assets/poster.jpg"
+             alt="Poster Gebyar Al Azhar Hamka 2027"
+             class="w-full h-auto object-contain block" />
+      </div>
+    </section>
+
+    <!-- Info Strip Ringkas -->
+    <section class="mt-4 bg-white rounded-2xl border border-slate-200/70 shadow-sm grid grid-cols-2 sm:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-slate-100 overflow-hidden reveal">
+      <div class="p-3.5 sm:p-4">
+        <p class="text-[10px] font-medium text-slate-400 uppercase tracking-wider">Pelaksanaan</p>
+        <p id="info-tanggal" class="mt-0.5 text-[12.5px] font-bold text-slate-800">Segera Diumumkan</p>
+      </div>
+      <div class="p-3.5 sm:p-4">
+        <p class="text-[10px] font-medium text-slate-400 uppercase tracking-wider">Lokasi</p>
+        <p id="info-lokasi" class="mt-0.5 text-[12.5px] font-bold text-slate-800">Yogya Ciledug &amp; Ramayana Plered</p>
+      </div>
+      <div class="p-3.5 sm:p-4">
+        <p class="text-[10px] font-medium text-slate-400 uppercase tracking-wider">Peserta</p>
+        <p class="mt-0.5 text-[12.5px] font-bold text-slate-800">KB, TK A &amp; TK B</p>
+      </div>
+      <div class="p-3.5 sm:p-4">
+        <p class="text-[10px] font-medium text-slate-400 uppercase tracking-wider">Status</p>
+        <p id="info-status" class="mt-0.5 text-[12.5px] font-bold text-azhar-600">Dibuka Online</p>
+      </div>
+    </section>
+
+    <!-- ORNAMEN 2: Garis Pemisah Bintang 8 Sudut (Simetris Tengah) -->
+    <div class="mt-8 flex items-center justify-center gap-3 max-w-[240px] mx-auto" aria-hidden="true">
+      <span class="flex-1 h-px bg-gradient-to-r from-transparent to-slate-300"></span>
+      <svg class="w-4 h-4 text-amber-500/90 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 1l2.8 4.4L20 5l-.4 5.2L24 12l-4.4 2.8L20 20l-5.2-.4L12 24l-2.8-4.4L4 20l.4-5.2L0 12l4.4-2.8L4 4l5.2.4L12 1z" />
+      </svg>
+      <span class="flex-1 h-px bg-gradient-to-l from-transparent to-slate-300"></span>
+    </div>
+
+    <!-- Cabang Lomba (Gabung 1 Kartu, 1 Tombol Daftar) -->
+    <section id="pilih-unit" class="mt-8 scroll-mt-20 reveal">
+      <div class="mb-4">
+        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight">Cabang Lomba &amp; Pendaftaran</h2>
+        <p class="mt-0.5 text-[13px] text-slate-500">Lihat kategori sesuai jenjang dan usia peserta, lalu klik Daftar Lomba di bawah.</p>
+      </div>
+
+      <article class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200/80 border-t-4 border-t-azhar-600 shadow-sm">
+        <div class="divide-y divide-slate-100">
+
+          <!-- Kelompok Bermain (KB) -->
+          <div class="pb-4">
+            <span class="inline-block px-2.5 py-0.5 rounded-md bg-amber-50 text-amber-800 border border-amber-200/70 text-[10.5px] font-bold tracking-wide">
+              KB · Usia 2–3 Tahun
+            </span>
+            <h3 class="mt-2 text-base font-extrabold text-slate-900">Kelompok Bermain (KB)</h3>
+            <ul class="mt-2.5 space-y-1.5 text-[13px] font-medium text-slate-700">
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-500 shrink-0"></span>
+                <span>Lomba Photo Genic</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-500 shrink-0"></span>
+                <span>Lomba Baby Dance</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- TK -->
+          <div class="py-4">
+            <span class="inline-block px-2.5 py-0.5 rounded-md bg-azhar-50 text-azhar-700 border border-azhar-100 text-[10.5px] font-bold tracking-wide">
+              TK · Usia 2–4 Tahun
+            </span>
+            <h3 class="mt-2 text-base font-extrabold text-slate-900">Unit TK</h3>
+            <ul class="mt-2.5 space-y-1.5 text-[13px] font-medium text-slate-700">
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-azhar-500 shrink-0"></span>
+                <span>Lomba Ketangkasan</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-azhar-500 shrink-0"></span>
+                <span>Lomba Fashion Show</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Unit SD (Peserta TK Kelompok A & B) -->
+          <div class="pt-4">
+            <span class="inline-block px-2.5 py-0.5 rounded-md bg-sd-50 text-sd-700 border border-sd-100 text-[10.5px] font-bold tracking-wide">
+              Unit SD · Peserta TK Kelompok A &amp; B
+            </span>
+            <h3 class="mt-2 text-base font-extrabold text-slate-900">Kategori TK Kelompok A &amp; B</h3>
+            <ul class="mt-2.5 space-y-1.5 text-[13px] font-medium text-slate-700">
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-sd-600 shrink-0"></span>
+                <span>Lomba Mewarnai <span class="text-slate-400 font-normal">(TK Kelompok A &amp; B)</span></span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-sd-600 shrink-0"></span>
+                <span>Lomba Rangking 1 <span class="text-slate-400 font-normal">(TK Kelompok B)</span></span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- 1 Tombol Gabungan -->
+        <a id="btn-daftar-lomba" href="#" target="_blank" rel="noopener noreferrer"
+           class="tap-scale mt-6 w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-azhar-600 hover:bg-azhar-700 text-white font-bold text-sm shadow-sm transition">
+          <span>Daftar Lomba</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7v9" />
+          </svg>
+        </a>
+      </article>
+    </section>
+
+    <!-- Biaya, Periode & Fasilitas -->
+    <section class="mt-8 reveal">
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200/80 shadow-sm space-y-5">
+
+        <!-- Biaya -->
+        <div class="flex items-center justify-between gap-4 pb-4 border-b border-slate-100">
+          <div>
+            <p class="text-[10.5px] font-bold uppercase tracking-wider text-slate-400">Biaya Pendaftaran</p>
+            <p class="mt-0.5 text-xl sm:text-2xl font-extrabold text-azhar-700">Rp35.000 <span class="text-xs font-medium text-slate-500">/ peserta</span></p>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-800 border border-amber-200/70 text-[11px] font-bold shrink-0">
+            Via Transfer
+          </span>
+        </div>
+
+        <!-- Periode Pendaftaran per Lokasi -->
+        <div class="pb-4 border-b border-slate-100">
+          <p class="text-xs font-extrabold text-slate-900 mb-2.5">Periode Pendaftaran</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[12.5px]">
+            <div class="rounded-xl bg-slate-50 border border-slate-200/70 px-3.5 py-2.5">
+              <p class="font-bold text-slate-800">Yogya Ciledug <span class="font-normal text-slate-500">(Cirebon Timur)</span></p>
+              <p class="mt-0.5 text-azhar-700 font-semibold">1 – 14 Januari 2027</p>
+            </div>
+            <div class="rounded-xl bg-slate-50 border border-slate-200/70 px-3.5 py-2.5">
+              <p class="font-bold text-slate-800">Ramayana Plered <span class="font-normal text-slate-500">(Cirebon Barat)</span></p>
+              <p class="mt-0.5 text-azhar-700 font-semibold">1 – 20 Januari 2027</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fasilitas Peserta -->
+        <div>
+          <p class="text-xs font-extrabold text-slate-900 mb-2.5">Fasilitas yang Diperoleh Peserta</p>
+          <ul class="grid grid-cols-2 gap-x-3 gap-y-2 text-[12.5px] font-medium text-slate-700">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-azhar-500 shrink-0"></span>Snack box</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-azhar-500 shrink-0"></span>Stiker</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-azhar-500 shrink-0"></span>Kipas tangan</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-azhar-500 shrink-0"></span>Tas goodie bag</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-azhar-500 shrink-0"></span>Piagam keikutsertaan</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-azhar-500 shrink-0"></span>Brosur &amp; info PMB</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Mekanisme Pendaftaran -->
+    <section class="mt-10 reveal">
+      <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight mb-3.5">Mekanisme Pendaftaran</h2>
+
+      <div class="bg-white rounded-2xl border border-slate-200/70 shadow-sm divide-y divide-slate-100">
+        <div class="p-4 flex items-start gap-3.5">
+          <div class="w-7 h-7 rounded-lg bg-azhar-50 text-azhar-700 border border-azhar-100 font-extrabold text-xs flex items-center justify-center shrink-0">01</div>
+          <div>
+            <h3 class="text-[13.5px] font-bold text-slate-900">Isi Formulir Pendaftaran</h3>
+            <p class="mt-0.5 text-[12.5px] text-slate-500 leading-relaxed">
+              Hubungi admin atau langsung klik tombol <b>Daftar Lomba</b>, lalu lengkapi data peserta sesuai akte dan pilih lokasi lomba (<b>Yogya Ciledug</b> atau <b>Ramayana Plered</b>).
+            </p>
+          </div>
+        </div>
+        <div class="p-4 flex items-start gap-3.5">
+          <div class="w-7 h-7 rounded-lg bg-azhar-50 text-azhar-700 border border-azhar-100 font-extrabold text-xs flex items-center justify-center shrink-0">02</div>
+          <div>
+            <h3 class="text-[13.5px] font-bold text-slate-900">Transfer &amp; Konfirmasi</h3>
+            <p class="mt-0.5 text-[12.5px] text-slate-500 leading-relaxed">
+              Transfer biaya pendaftaran <b>Rp35.000</b> ke rekening KB/TK, unggah bukti di formulir, lalu konfirmasi ke panitia untuk verifikasi.
+            </p>
+          </div>
+        </div>
+        <div class="p-4 flex items-start gap-3.5">
+          <div class="w-7 h-7 rounded-lg bg-azhar-50 text-azhar-700 border border-azhar-100 font-extrabold text-xs flex items-center justify-center shrink-0">03</div>
+          <div>
+            <h3 class="text-[13.5px] font-bold text-slate-900">Masuk Grup &amp; Terima Juknis</h3>
+            <p class="mt-0.5 text-[12.5px] text-slate-500 leading-relaxed">
+              Setelah terverifikasi, peserta akan dimasukkan ke grup WhatsApp dan mendapatkan juknis per mata lomba dari tim registrasi.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="mt-10 reveal">
+      <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight mb-3.5">Pertanyaan Umum</h2>
+
+      <div class="bg-white rounded-2xl border border-slate-200/70 shadow-sm divide-y divide-slate-100 overflow-hidden">
+        <details class="group">
+          <summary class="flex items-center justify-between gap-4 p-4 cursor-pointer text-[13.5px] font-semibold text-slate-800 hover:bg-slate-50/70 transition">
+            <span>Apakah 1 peserta boleh mengikuti lebih dari 1 lomba?</span>
+            <svg class="faq-arrow w-4 h-4 text-slate-400 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </summary>
+          <div class="px-4 pb-4 text-[12.5px] text-slate-500 leading-relaxed">
+            Silakan sesuaikan dengan ketentuan jadwal masing-masing cabang lomba pada dokumen Juknis (PDF). Jika jadwal tidak bentrok, peserta diperbolehkan mendaftar lebih dari satu cabang.
+          </div>
+        </details>
+
+        <details class="group">
+          <summary class="flex items-center justify-between gap-4 p-4 cursor-pointer text-[13.5px] font-semibold text-slate-800 hover:bg-slate-50/70 transition">
+            <span>Bagaimana cara konfirmasi pembayaran?</span>
+            <svg class="faq-arrow w-4 h-4 text-slate-400 shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </summary>
+          <div class="px-4 pb-4 text-[12.5px] text-slate-500 leading-relaxed">
+            Setelah mengisi formulir pendaftaran, simpan bukti transfer lalu kirimkan kepada admin melalui tombol WhatsApp di bawah dengan menyertakan nama lengkap peserta dan cabang lomba.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Contact Person -->
+    <section class="mt-10 bg-white rounded-2xl p-5 border border-slate-200/70 shadow-sm reveal">
+      <h2 class="text-[15px] font-extrabold text-slate-900">Butuh Bantuan Registrasi?</h2>
+      <p class="mt-0.5 text-[12.5px] text-slate-500">Konfirmasi pendaftaran atau hubungi panitia kami langsung melalui WhatsApp.</p>
+
+      <div class="mt-4 grid grid-cols-2 gap-2.5">
+        <a id="btn-wa-tk" href="#" target="_blank" rel="noopener noreferrer"
+           class="tap-scale inline-flex items-center justify-center px-3 py-2.5 rounded-xl bg-azhar-50 hover:bg-azhar-100 border border-azhar-100 text-azhar-700 text-xs font-bold transition">
+          Pak Arya (KB/TK)
+        </a>
+        <a id="btn-wa-sd" href="#" target="_blank" rel="noopener noreferrer"
+           class="tap-scale inline-flex items-center justify-center px-3 py-2.5 rounded-xl bg-sd-50 hover:bg-sd-100 border border-sd-100 text-sd-700 text-xs font-bold transition">
+          Ibu Yuli (SD)
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Popup Poster Pengumuman / PMB (Anti-Nyangkut) -->
+  <div id="popup-overlay" class="popup-overlay fixed inset-0 z-50 flex flex-col items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+    <div class="popup-card relative w-full max-w-[380px] flex flex-col items-center gap-3.5">
+      <a id="popup-link" href="#" target="_blank" rel="noopener noreferrer"
+         class="block w-full rounded-2xl overflow-hidden shadow-2xl border border-white/20 bg-white">
+        <img src="assets/popup-pmb.jpg"
+             alt="Pengumuman PMB KB-TK dan SD Islam Al Azhar Cirebon"
+             class="w-full max-h-[72dvh] object-contain block" />
+      </a>
+
+      <button id="popup-close-btn"
+              type="button"
+              onclick="document.getElementById('popup-overlay').style.display='none'; document.body.style.overflow='';"
+              class="tap-scale px-6 py-2.5 rounded-full bg-azhar-600 hover:bg-azhar-700 text-white text-xs font-semibold border border-white/20 shadow-lg transition cursor-pointer">
+        Tutup
+      </button>
+    </div>
+  </div>
+
+  <!-- Toast Notifikasi Salin Link -->
+  <div id="toast" style="display:none;" class="toast pointer-events-none fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs font-semibold shadow-lg">
+    Link pendaftaran berhasil disalin
+  </div>
+
+<footer class="border-t border-slate-200/70 bg-white py-6 px-4 text-center">
+    <p class="text-xs font-bold text-slate-700">Yayasan Siti Chodidjah Cirebon</p>
+    <p class="mt-0.5 text-[11px] text-slate-500">Jl. Kampung Melati No. 7 Kesambi, Kota Cirebon</p>
+    <p class="mt-3 text-[10px] text-slate-400">
+      Built by
+      <a href="https://portfolio-arya-sable.vercel.app/"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="font-semibold text-slate-500 hover:text-azhar-700 underline underline-offset-2 transition">
+        Arya
+      </a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
