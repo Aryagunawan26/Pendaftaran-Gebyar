@@ -3,8 +3,6 @@
    ========================================================= */
 
 const CONFIG = {
-  tanggal: "17 Jan 2027 (Yogya Ciledug)<br>24 Jan 2027 (Ramayana Plered)",
-  lokasi: "Yogya Ciledug & Ramayana Plered",
   status: "Dibuka Online",
 
   // 1 Link Google Form gabungan
@@ -25,9 +23,8 @@ const CONFIG = {
 
 document.addEventListener("DOMContentLoaded", () => {
   // 1. Informasi singkat
-  document.getElementById("info-tanggal").innerHTML = CONFIG.tanggal;
-  document.getElementById("info-lokasi").textContent = CONFIG.lokasi;
-  document.getElementById("info-status").textContent = CONFIG.status;
+  const infoStatus = document.getElementById("info-status");
+  if (infoStatus) infoStatus.textContent = CONFIG.status;
 
   // 2. Link utama (semua tombol daftar ke 1 link Google Form)
   document.getElementById("btn-juknis").href = CONFIG.linkJuknis;
